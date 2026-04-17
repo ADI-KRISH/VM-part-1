@@ -1,0 +1,4 @@
+Push Constant 5
+Pop Local 6
+add
+sub
